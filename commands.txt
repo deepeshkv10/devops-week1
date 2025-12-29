@@ -1,0 +1,20 @@
+ls – Lists files and directories
+pwd – Shows current directory path
+cd – Changes directory
+mkdir – Creates a new directory
+rmdir – Deletes an empty directory
+touch – Creates a file
+rm – Deletes files or directories
+cp – Copies files
+mv – Moves or renames files
+cat – Displays file content
+less – Views file content page by page
+head – Shows first lines of a file
+tail – Shows last lines of a file
+chmod – Changes file permissions
+chown – Changes file owner
+whoami – Shows current user
+uname – Shows system information
+df – Shows disk usage
+free – Shows memory usage
+man – Displays command manual

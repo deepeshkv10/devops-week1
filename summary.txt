@@ -1,0 +1,2 @@
+This week I learned basic Linux commands, file permissions, and user management.
+I also learned how Git helps track changes and collaborate using branches.
